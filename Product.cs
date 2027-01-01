@@ -58,5 +58,17 @@
             }
 
         }
+
+        public static List<string> TransformProducts(List<Product> products, Func<Product, string> func)
+        {
+
+            List<string> summaryList = new();
+            foreach (var item in products)
+            {
+
+                summaryList.Add(func(item));
+            }
+            return summaryList;
+        }
     }
 }

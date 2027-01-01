@@ -60,6 +60,23 @@
             Console.WriteLine("\n---Detailed Report---");
             Product.PrintReport(catalog, item => Console.WriteLine($"[{item.Category}] {item.Name} | Price: {item.Price}$ | Stock: {item.Stock}"));
 
+            Console.WriteLine("===================");
+            Console.WriteLine("========Task3.2===========");
+
+            List<string> summaryList = Product.TransformProducts(catalog, item => $"{item.Name} ({item.Price}$)");
+            Console.WriteLine("\n---Summary List---");
+            foreach (var item in summaryList)
+            {
+                Console.WriteLine(item);
+            }
+
+            List<string> priceLabels = Product.TransformProducts(catalog, item => $"{item.Name}: {(item.Price > 100 ? "Expensive" : "Affordable")}");
+
+            Console.WriteLine("\n---Price Labels---");
+            foreach (var item in priceLabels)
+            {
+                Console.WriteLine(item);
+            }
 
 
         }
