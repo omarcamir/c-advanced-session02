@@ -78,6 +78,19 @@
                 Console.WriteLine(item);
             }
 
+            Console.WriteLine("===================");
+            Console.WriteLine("========Task3.3===========");
+
+            List<Product> lowStockProducts = Product.FilterProducts(catalog,
+                item => item.Stock < 20
+                );
+            Console.WriteLine("\n---Low Stock Alert---");
+            foreach (var item in lowStockProducts)
+            {
+                Console.WriteLine($"[LOW STOCK] {item.Name}: only {item.Stock} left!");
+            }
+
+
 
         }
     }

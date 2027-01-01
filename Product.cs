@@ -70,5 +70,20 @@
             }
             return summaryList;
         }
+
+        public static List<Product> FilterProducts(List<Product> products, Predicate<Product> predicate)
+        {
+            List<Product> filteredList = new();
+            foreach (var item in products)
+            {
+                if (predicate(item))
+                {
+
+                    filteredList.Add(item);
+                }
+            }
+            return filteredList;
+
+        }
     }
 }
