@@ -52,6 +52,13 @@
             Product.Print("ClothingUnder100", ClothingUnder100);
 
             Console.WriteLine("===================");
+            Console.WriteLine("========Task3===========");
+
+            Console.WriteLine("\n---Short Report---");
+            Product.PrintReport(catalog, item => Console.WriteLine($"{item.Name} | Price: {item.Price}"));
+
+            Console.WriteLine("\n---Detailed Report---");
+            Product.PrintReport(catalog, item => Console.WriteLine($"[{item.Category}] {item.Name} | Price: {item.Price}$ | Stock: {item.Stock}"));
 
 
 

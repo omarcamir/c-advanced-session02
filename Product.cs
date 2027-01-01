@@ -49,5 +49,14 @@
             }
 
         }
+
+        public static void PrintReport(List<Product> products, Action<Product> action)
+        {
+            foreach (var item in products)
+            {
+                action(item);
+            }
+
+        }
     }
 }
